@@ -1,6 +1,6 @@
 import { useState } from "react";
 import StartScreen from "./components/StartScreen";
-import GamePage from "./components/gamePage";
+import GamePage from "./components/GamePage";
 
 function App() {
   const [screen, setScreen] = useState("start");
